@@ -3,9 +3,9 @@ html, body {
   margin: 0;
   padding: 0;
   height: 100%;
-  background: #000;
-  color: #f2f2f2;
-  font-family: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background: #0F1115;
+  color: #E8EAF0;
+  font-family: "Avenir Next", -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
   overflow: hidden;
   -webkit-user-select: none;
   -webkit-text-size-adjust: 100%;
@@ -35,7 +35,7 @@ html, body {
 }
 #date {
   font-size: 3.8vmin;
-  color: #b8b8b8;
+  color: #8B93A7;
   margin-top: 1vmin;
   text-transform: capitalize;
 }
@@ -61,7 +61,7 @@ html, body {
   font-size: 4.4vmin;
   font-weight: 400;
   margin: 0 0 0.5vmin 0;
-  color: #d8d8d8;
+  color: #C9CDD8;
 }
 .actuel {
   font-size: 11vmin;
@@ -74,7 +74,7 @@ html, body {
 }
 .detail {
   font-size: 3.2vmin;
-  color: #a8a8a8;
+  color: #8B93A7;
   margin-top: 0.5vmin;
   min-height: 4vmin;
 }
@@ -91,24 +91,33 @@ html, body {
   padding: 0.4vmin 0;
   text-align: center;
 }
-.hh { font-size: 2.2vmin; color: #9a9a9a; }
-.demain .hh { color: #d9b36a; } /* heures du lendemain */
+.hh { font-size: 2.2vmin; color: #8B93A7; }
+.demain .hh { color: #9FB4FF; } /* heures du lendemain */
 .hi { font-size: 3.3vmin; line-height: 1.1; }
-.ht { font-size: 2.8vmin; color: #e0e0e0; }
-.hp { font-size: 2vmin; color: #7fb0d8; }
-.hm { font-size: 1.9vmin; color: #5f95c4; }
+.ht { font-size: 2.8vmin; color: #D5D8E0; }
+.hp { font-size: 2vmin; color: #7C9CFF; }
+.hm { font-size: 1.9vmin; color: #5A78D6; }
 #statut {
   -webkit-flex: 0 0 auto;
   flex: 0 0 auto;
   text-align: center;
   font-size: 2.2vmin;
-  color: #666;
+  color: #5C6478;
   min-height: 3vmin;
 }
 #statut.erreur {
-  color: #e0a040;
+  color: #FFB86B;
 }
 /* Mode nuit (22h-7h) : affichage très atténué */
 body.nuit #app {
   opacity: 0.28;
+}
+
+/* Identité visuelle Minuit (v10) */
+#version {
+  position: fixed;
+  right: 3vmin;
+  bottom: 1vmin;
+  font-size: 2vmin;
+  color: #5C6478;
 }

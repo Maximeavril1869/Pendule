@@ -89,3 +89,12 @@
 - Option 2 retenue : tâche cron-job.org (toutes les 15 min) qui lance `meteo.yml` via l'API GitHub, avec un jeton limité au dépôt (Actions lecture/écriture, expire dans 1 an, créé le 18/11/2026). Test à 17 h 13 : réponse 204, lancement `workflow_dispatch` réussi côté GitHub.
 - Planning `schedule` retiré de `meteo.yml` (jamais déclenché). `ARCHITECTURE.md` mis à jour (section « Déclenchement automatique »).
 - À vérifier sur la durée : que les lancements s'enchaînent toutes les 15 min.
+
+## 2026-11-29 — v10 : nouvelle identité visuelle « Minuit » (mode sombre)
+
+- Palette A : fond #0F1115, surfaces #1A1D24 / #232733, bordures #2C313C, texte #E8EAF0, texte secondaire #8B93A7, accent #7C9CFF.
+- Polices : Avenir Next, repli Helvetica Neue (polices système d'iOS, aucune police chargée depuis le réseau : l'app reste locale et hors ligne).
+- Couleurs : `style.css` (couleurs en dur, pas de variables : compatibilité iPad 2 / iOS 9.3.5).
+- Version affichée en bas à droite (`v10`, alignée sur `app.js?v=10` dans `index.html`) : elle n'était affichée nulle part.
+- Aucune syntaxe CSS récente ajoutée (iOS 9.3.5).
+- Vérifié par captures navigateur (390×844, mode sombre) : aucune erreur de script. Rendu réel sur iPhone / iPad Pro à valider par l'auteur.
