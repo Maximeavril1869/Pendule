@@ -98,3 +98,11 @@
 - Version affichée en bas à droite (`v10`, alignée sur `app.js?v=10` dans `index.html`) : elle n'était affichée nulle part.
 - Aucune syntaxe CSS récente ajoutée (iOS 9.3.5).
 - Vérifié par captures navigateur (390×844, mode sombre) : aucune erreur de script. Rendu réel sur iPhone / iPad Pro à valider par l'auteur.
+
+## 2027-01-01 — v11 : jeton cron-job.org renouvelé
+
+- Panne : plus de mise à jour météo du 30/12/2026 (23 h 45) au 01/01/2027, jeton GitHub « cron-job Pendule » expiré (bien avant l'année prévue le 18/11/2026).
+- Jeton régénéré par Maxime et remplacé dans cron-job.org. Nouvelle expiration : 31/01/2027 (30 jours).
+- Vérifié : lancement `workflow_dispatch` réussi à 10 h 56 UTC et `meteo.json` mis à jour.
+- À faire : régénérer pour 1 an avant le 31/01/2027.
+- Version affichée passée à v11 (aucun changement de fonctionnement).

@@ -46,7 +46,7 @@ GitHub Actions (meteo.yml), lancé à chaque requête
 
 - Le planning `schedule` de GitHub ne s'est jamais déclenché sur ce dépôt ; remplacé par un service externe.
 - Tâche cron-job.org « Pendule météo » : POST sur `/repos/Maximeavril1869/Pendule/actions/workflows/meteo.yml/dispatches`, corps `{"ref":"main"}`, toutes les 15 min.
-- Jeton GitHub fine-grained, limité au dépôt Pendule, permission « Actions : lecture et écriture », **expire dans 1 an** (créé le 2026-11-18) : à renouveler, sinon la météo n'est plus mise à jour. Le jeton n'est stocké que dans cron-job.org, jamais dans le dépôt.
+- Jeton GitHub fine-grained, limité au dépôt Pendule, permission « Actions : lecture et écriture », **expire le 2027-01-31** (renouvelé le 2027-01-01 pour 30 jours) : à renouveler avant, sinon la météo n'est plus mise à jour. Durée visée : 1 an. Le jeton n'est stocké que dans cron-job.org, jamais dans le dépôt.
 
 ## Identité visuelle (v10, 2026-11-29)
 
